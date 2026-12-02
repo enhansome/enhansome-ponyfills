@@ -172,7 +172,7 @@
             "open_issues": 15,
             "owner": "MikeMcl",
             "repo": "bignumber.js",
-            "stars": 7015,
+            "stars": 7014,
             "topics": [
               "arbitrary-precision",
               "bigdecimal",
@@ -575,7 +575,7 @@
             "id": 10227611,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-10-13T09:22:07Z",
+            "last_commit": "2026-12-01T03:03:13Z",
             "open_issues": 2,
             "owner": "juliangruber",
             "repo": "isarray",
@@ -1238,7 +1238,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T20:15:03.253Z",
+    "last_updated": "2026-12-02T04:29:11.153Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome ponyfills for writing cross-platform and cross-browser code.",
