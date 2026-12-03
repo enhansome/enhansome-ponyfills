@@ -172,7 +172,7 @@
             "open_issues": 15,
             "owner": "MikeMcl",
             "repo": "bignumber.js",
-            "stars": 7014,
+            "stars": 7015,
             "topics": [
               "arbitrary-precision",
               "bigdecimal",
@@ -575,8 +575,8 @@
             "id": 10227611,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T03:03:13Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-02T15:17:42Z",
+            "open_issues": 1,
             "owner": "juliangruber",
             "repo": "isarray",
             "stars": 132,
@@ -900,7 +900,7 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2022-01-31T14:35:47Z",
-            "open_issues": 2,
+            "open_issues": 1,
             "owner": "chrisdickinson",
             "repo": "raf",
             "stars": 736,
@@ -924,7 +924,7 @@
             "open_issues": 16,
             "owner": "mo",
             "repo": "abortcontroller-polyfill",
-            "stars": 340,
+            "stars": 341,
             "topics": [
               "abortcontroller",
               "abortsignal",
@@ -1238,7 +1238,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T04:29:11.153Z",
+    "last_updated": "2026-12-03T09:02:53.803Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome ponyfills for writing cross-platform and cross-browser code.",
@@ -1250,7 +1250,7 @@
       "open_issues": 0,
       "owner": "Richienb",
       "repo": "awesome-ponyfills",
-      "stars": 65,
+      "stars": 66,
       "topics": [
         "awesome",
         "awesome-list",
