@@ -19,7 +19,7 @@
             "open_issues": 26,
             "owner": "stefanpenner",
             "repo": "es6-promise",
-            "stars": 7243,
+            "stars": 7238,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:50.435Z"
@@ -168,11 +168,11 @@
             "id": 6602323,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-08-31T18:20:35Z",
-            "open_issues": 15,
+            "last_commit": "2027-01-01T12:36:11Z",
+            "open_issues": 0,
             "owner": "MikeMcl",
             "repo": "bignumber.js",
-            "stars": 7015,
+            "stars": 7016,
             "topics": [
               "arbitrary-precision",
               "bigdecimal",
@@ -264,7 +264,7 @@
             "id": 205726465,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2025-09-12T05:01:31Z",
+            "last_commit": "2026-12-18T19:47:24Z",
             "open_issues": 1,
             "owner": "es-shims",
             "repo": "String.prototype.replaceAll",
@@ -395,7 +395,7 @@
             "open_issues": 17,
             "owner": "bestiejs",
             "repo": "json3",
-            "stars": 1016,
+            "stars": 1014,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:50.435Z"
@@ -416,7 +416,7 @@
             "open_issues": 0,
             "owner": "sindresorhus",
             "repo": "object-assign",
-            "stars": 919,
+            "stars": 921,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:50.435Z"
@@ -575,11 +575,11 @@
             "id": 10227611,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T15:17:42Z",
+            "last_commit": "2026-12-28T19:18:07Z",
             "open_issues": 1,
             "owner": "juliangruber",
             "repo": "isarray",
-            "stars": 132,
+            "stars": 133,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:50.435Z"
@@ -596,7 +596,7 @@
             "id": 28753032,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-09-11T19:29:55Z",
+            "last_commit": "2026-12-09T07:51:33Z",
             "open_issues": 1,
             "owner": "es-shims",
             "repo": "array-includes",
@@ -861,7 +861,7 @@
             "open_issues": 5,
             "owner": "jhildenbiddle",
             "repo": "css-vars-ponyfill",
-            "stars": 1453,
+            "stars": 1451,
             "topics": [
               "client",
               "client-side",
@@ -903,7 +903,7 @@
             "open_issues": 1,
             "owner": "chrisdickinson",
             "repo": "raf",
-            "stars": 736,
+            "stars": 734,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:50.435Z"
@@ -948,11 +948,11 @@
             "id": 111308426,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T18:13:15Z",
-            "open_issues": 11,
+            "last_commit": "2026-12-31T11:39:56Z",
+            "open_issues": 13,
             "owner": "thegecko",
             "repo": "webbluetooth",
-            "stars": 202,
+            "stars": 203,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:50.435Z"
@@ -1132,7 +1132,7 @@
             "open_issues": 15,
             "owner": "browserify",
             "repo": "events",
-            "stars": 1409,
+            "stars": 1408,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:50.435Z"
@@ -1238,7 +1238,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T09:02:53.803Z",
+    "last_updated": "2027-01-02T14:28:46.344Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome ponyfills for writing cross-platform and cross-browser code.",
